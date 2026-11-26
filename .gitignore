@@ -1,0 +1,21 @@
+# Virtual environment (rebuild it from requirements.txt instead)
+.venv/
+
+# Python's automatic cache files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter auto-saves
+.ipynb_checkpoints/
+
+# Datasets (large; downloaded by scripts instead)
+data/raw/
+data/processed/
+
+# Raw experiment outputs (summaries will be saved separately)
+results/runs/
+
+# Editor and Windows clutter
+.vscode/
+Thumbs.db
