@@ -21,3 +21,5 @@ results/runs/
 Thumbs.db
 
 *.egg-info/
+
+scratch/

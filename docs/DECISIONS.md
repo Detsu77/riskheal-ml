@@ -71,3 +71,10 @@ Format: **What** we decided · **Why** · **Alternatives** we considered.
 - **Why:** Produces whole arrays at once (fast), lets us choose any θ schedule, and records
   the true drift points. Same rule as River's SEA (D-009).
 - **Not yet:** gradual drift. Added when needed.
+
+## D-011 · How code gets written: a mix that shifts towards me (2026-11-28)
+- **What:** Complex/new code: Claude explains and shows it in small pieces, I type it.
+  Small pieces using ideas I already know: I write first, Claude reviews.
+  Zips only for setup files. Over time I write more; by M10 I write most code.
+- **Why:** Reading code feels like understanding but isn't. Writing it is what lets me
+  explain and debug it myself.

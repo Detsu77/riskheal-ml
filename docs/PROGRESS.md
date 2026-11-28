@@ -3,6 +3,7 @@
 > **Teaching rule:** All explanations, answers and lessons must use simple words a complete beginner
 > can understand: define every new term, examples before formulas, everyday analogies, no
 > unexplained jargon.
+> **Coding rule:** see D-011. I type or write the code myself; zips only for setup files.
 >
 > **To continue in a new conversation:** share this file, `DECISIONS.md` and the project report.
 
