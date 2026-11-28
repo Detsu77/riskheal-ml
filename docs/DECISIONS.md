@@ -60,3 +60,14 @@ Format: **What** we decided · **Why** · **Alternatives** we considered.
   `D:\Projects\riskheal-ml`. Solo repository.
 - **Why:** River 0.27.0 provides a Python 3.14 Windows wheel; all core libraries installed and
   imported successfully.
+
+## D-009 · SEA label rule follows River: label 1 if f1 + f2 > θ (2026-11-28)
+- **What:** Use River's convention for SEA labels.
+- **Why:** Descriptions of SEA disagree on the direction of the rule. Following the library we
+  compare against keeps our data consistent with it (checked in River 0.27.0 source).
+
+## D-010 · Our own NumPy SEA generator instead of River's (2026-11-28)
+- **What:** `make_sea_stream` in `src/riskheal/streams/synthetic.py`.
+- **Why:** Produces whole arrays at once (fast), lets us choose any θ schedule, and records
+  the true drift points. Same rule as River's SEA (D-009).
+- **Not yet:** gradual drift. Added when needed.

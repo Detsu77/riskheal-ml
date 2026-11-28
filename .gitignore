@@ -19,3 +19,5 @@ results/runs/
 # Editor and Windows clutter
 .vscode/
 Thumbs.db
+
+*.egg-info/
