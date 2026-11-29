@@ -11,8 +11,8 @@ Last updated: 2026-11-27
 
 ## Current status
 
-- **Current milestone:** M1 — Streams and prequential evaluation
-- **Next up:** M2 — Base learner wrapper and baselines
+- **Current milestone:** M2 — Base learner wrapper and baselines
+- **Next up:** M3 — Performance monitor
 
 ## Environment
 
@@ -37,7 +37,7 @@ scipy 1.18.1 · matplotlib 3.11.2 · pyyaml 6.0.4 · pytest 9.2.0
 
 **Phase 3: Components**
 - [x] M0 — Setup: Git, virtual environment, libraries, docs, first commit
-- [ ] M1 — Streams and prequential (test-then-train) evaluation, static baseline
+- [x] M1 — Streams and prequential (test-then-train) evaluation, static baseline
 - [ ] M2 — Base learner wrapper; incremental and periodic baselines
 - [ ] M3 — Performance monitor (rolling metrics, reference performance, label-delay hook)
 - [ ] M4 — Uncertainty (entropy)
@@ -67,6 +67,12 @@ scipy 1.18.1 · matplotlib 3.11.2 · pyyaml 6.0.4 · pytest 9.2.0
 - pip, installing libraries, recording versions for reproducibility
 - Git workflow: staging area (add), commit, remote, push
 - Debugging a failed push: read the error, list causes, check each with evidence
+- Batch vs streaming learning; types of drift (sudden, gradual, incremental, recurring)
+- Test-then-train (prequential) evaluation, built step by step
+- SEA stream: the rule, label noise, why only rows near the boundary change
+- Batch-to-batch wobble: why drift is hard to tell apart from bad luck
+- Python: NumPy arrays, columns, comparisons, mean, for loops, range, slicing, if, def
+- Testing with pytest: assert, passing and failing tests
 
 ## Open questions (decided when we reach them)
 
@@ -76,6 +82,7 @@ scipy 1.18.1 · matplotlib 3.11.2 · pyyaml 6.0.4 · pytest 9.2.0
 - What to do when healing keeps failing batch after batch (M9)
 - Tuning protocol for weights/thresholds (M12)
 - Choose a license for the repository (before M15)
+- Tests for run_prequential (M2, once a learning model exists)
 
 ## Known issues / bugs
 
