@@ -7,7 +7,7 @@
 >
 > **To continue in a new conversation:** share this file, `DECISIONS.md` and the project report.
 
-Last updated: 2026-11-27
+Last updated: 2026-11-30
 
 ## Current status
 
