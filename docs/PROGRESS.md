@@ -76,7 +76,6 @@ scipy 1.18.1 · matplotlib 3.11.2 · pyyaml 6.0.4 · pytest 9.2.0
 
 ## Open questions (decided when we reach them)
 
-- Base learner: `SGDClassifier` or a River model? (M2)
 - Replay buffer strategy: reservoir vs class-balanced sampling (M7)
 - Promotion rule: validation window size, margin ε, statistical test, retention check (M9)
 - What to do when healing keeps failing batch after batch (M9)

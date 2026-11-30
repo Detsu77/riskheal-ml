@@ -78,3 +78,12 @@ Format: **What** we decided · **Why** · **Alternatives** we considered.
   Zips only for setup files. Over time I write more; by M10 I write most code.
 - **Why:** Reading code feels like understanding but isn't. Writing it is what lets me
   explain and debug it myself.
+
+## D-012 · Base learner: SGDClassifier with scaling (2026-12-01)
+- **What:** `SGDClassifier(loss="log_loss", learning_rate="constant", eta0=0.01)`,
+  with `StandardScaler` fit on the warm-up data only.
+- **Why:** Supports both nudging (`partial_fit`) and predicting probabilities, which
+  we need for uncertainty in M4. The default step size made the model jump wildly
+  on SEA; a small constant step was steady. Scaler fit on warm-up only, so no
+  future data is used.
+- **Revisit:** step size is a starting value, to be tuned in M12.
