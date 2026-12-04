@@ -42,7 +42,7 @@ ax.set_title("Comparison of baselines on a drifting SEA stream")
 ax.legend(loc="lower left")
 fig.tight_layout()
 
-out = Path("results/figures/m2_baselines2.png")
+out = Path("results/figures/m2_baselines.png")
 out.parent.mkdir(parents=True, exist_ok=True)
 fig.savefig(out, dpi=120)
 print(f"Chart saved to {out}")

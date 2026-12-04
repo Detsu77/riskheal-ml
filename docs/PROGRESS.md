@@ -11,8 +11,8 @@ Last updated: 2026-12-04
 
 ## Current status
 
-- **Current milestone:** M2 — Base learner wrapper and baselines
-- **Next up:** M3 — Performance monitor
+- **Current milestone:** M3 — Performance monitor
+- **Next up:** M4 — Uncertainty (entropy)
 
 ## Environment
 
@@ -38,7 +38,7 @@ scipy 1.18.1 · matplotlib 3.11.2 · pyyaml 6.0.4 · pytest 9.2.0
 **Phase 3: Components**
 - [x] M0 — Setup: Git, virtual environment, libraries, docs, first commit
 - [x] M1 — Streams and prequential (test-then-train) evaluation, static baseline
-- [ ] M2 — Base learner wrapper; incremental and periodic baselines
+- [x] M2 — Base learner wrapper; incremental and periodic baselines
 - [ ] M3 — Performance monitor (rolling metrics, reference performance, label-delay hook)
 - [ ] M4 — Uncertainty (entropy)
 - [ ] M5 — Drift detectors (EDDM from scratch, then River ADWIN/EDDM); drift-triggered baseline
@@ -73,6 +73,13 @@ scipy 1.18.1 · matplotlib 3.11.2 · pyyaml 6.0.4 · pytest 9.2.0
 - Batch-to-batch wobble: why drift is hard to tell apart from bad luck
 - Python: NumPy arrays, columns, comparisons, mean, for loops, range, slicing, if, def
 - Testing with pytest: assert, passing and failing tests
+- How real models store rules: weights and bias
+- Learning by nudging (partial_fit) vs starting over (fit); SGD and step size
+- Scaling inputs; fit the scaler on warm-up data only
+- Three baselines: static, always-learn, periodic, and their trade-offs
+- A model tuned to the present can be hit harder by the next drift
+- Python: classes, self, methods, dictionaries, f-strings, np.concatenate, negative slicing
+- Testing: fake learners, testing tricky lines, breaking code to check a test catches it
 
 ## Open questions (decided when we reach them)
 
@@ -81,8 +88,7 @@ scipy 1.18.1 · matplotlib 3.11.2 · pyyaml 6.0.4 · pytest 9.2.0
 - What to do when healing keeps failing batch after batch (M9)
 - Tuning protocol for weights/thresholds (M12)
 - Choose a license for the repository (before M15)
-- Tests for run_prequential (M2, once a learning model exists)
-- - Tune baseline settings fairly (e.g. Periodic's `every` and `window`), the same way as RiskHeal-ML's (M12)
+- Tune baseline settings fairly (e.g. Periodic's `every` and `window`), the same way as RiskHeal-ML's (M12)
 
 ## Known issues / bugs
 
