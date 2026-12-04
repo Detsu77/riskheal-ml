@@ -7,7 +7,7 @@
 >
 > **To continue in a new conversation:** share this file, `DECISIONS.md` and the project report.
 
-Last updated: 2026-11-30
+Last updated: 2026-12-04
 
 ## Current status
 
@@ -82,6 +82,7 @@ scipy 1.18.1 · matplotlib 3.11.2 · pyyaml 6.0.4 · pytest 9.2.0
 - Tuning protocol for weights/thresholds (M12)
 - Choose a license for the repository (before M15)
 - Tests for run_prequential (M2, once a learning model exists)
+- - Tune baseline settings fairly (e.g. Periodic's `every` and `window`), the same way as RiskHeal-ML's (M12)
 
 ## Known issues / bugs
 
